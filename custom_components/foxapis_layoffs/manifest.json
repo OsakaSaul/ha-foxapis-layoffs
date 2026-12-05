@@ -1,0 +1,14 @@
+{
+  "domain": "foxapis_layoffs",
+  "name": "FoxAPIs Layoff Watch",
+  "codeowners": [
+    "@OsakaSaul"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/OsakaSaul/ha-foxapis-layoffs",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/OsakaSaul/ha-foxapis-layoffs/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
