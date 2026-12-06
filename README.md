@@ -19,3 +19,7 @@ Each company uses one free lookup a day, and one at each restart. The free looku
 The company name you type is sent to foxapis.com. More: https://foxapis.com/free/
 
 FoxAPIs proprietary research. Not intended to be the sole basis for hiring, credit or tenancy decisions.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
