@@ -2,11 +2,17 @@
 
 A custom integration: watch an employer name and get a date sensor with the newest matching layoff notice. No key, no account.
 
-## Install (HACS custom repository)
+## Install
 
-1. HACS > menu > Custom repositories > add `https://github.com/OsakaSaul/ha-foxapis-layoffs`, type Integration.
-2. Install **FoxAPIs Layoff Watch**, restart Home Assistant.
+FoxAPIs Layoff Watch is in the HACS default store, so no custom repository is needed.
+
+1. Open HACS, search for **FoxAPIs Layoff Watch** and select it. Or open it directly: [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=OsakaSaul&repository=ha-foxapis-layoffs&category=integration)
+2. Press Download, then restart Home Assistant.
 3. Settings > Devices & services > Add integration > FoxAPIs Layoff Watch, type the employer name.
+
+### If it does not show in the search (older HACS)
+
+HACS > menu > Custom repositories > add `https://github.com/OsakaSaul/ha-foxapis-layoffs`, type Integration, then continue from step 2.
 
 ## What the sensor shows
 
